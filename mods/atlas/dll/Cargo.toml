@@ -1,0 +1,17 @@
+[package]
+name = "dll-atlas"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[lib]
+name = "atlas"
+crate-type = ["cdylib"]
+
+[dependencies]
+il2.workspace = true
+atlas-main = { path = "../main" }
+
+[features]
+# the minigames play themselves, for tests
+play = ["atlas-main/play"]

@@ -1,0 +1,18 @@
+[package]
+name = "atlas-main"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+il2.workspace = true
+game.workspace = true
+tor.workspace = true
+kit.workspace = true
+common.workspace = true
+atlas-base.workspace = true
+atlas-parts.workspace = true
+atlas-crisis = { path = "../crisis" }
+
+[features]
+play = ["atlas-parts/play", "atlas-crisis/play"]
