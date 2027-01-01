@@ -3,7 +3,7 @@ using BepInEx;
 
 namespace UnknownsAtlas;
 
-[BepInPlugin("com.daunknown0.atlas", "UNKNOWN'S ATLAS", "1.3.0")]
+[BepInPlugin("com.daunknown0.atlas", "UNKNOWN'S ATLAS", "2.0.0")]
 [BepInProcess("Among Us.exe")]
 [BepInDependency("me.eisbison.theotherroles", BepInDependency.DependencyFlags.SoftDependency)]
 public class AtlasPlugin : TorRust.RustPlugin
